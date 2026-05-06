@@ -177,7 +177,7 @@ function enviarWhatsApp() {
     render();
     mostrarMensaje("✔ Pedido enviado");
 
-    const numero = "51976146351";
+    const numero = "51945920838";
     window.open(`https://wa.me/${numero}?text=${mensaje}`, "_blank");
 }
 
