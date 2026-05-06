@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pedido</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header class="navbar">
+    <h1>🛒 Pedido</h1>
+    <a href="index.html" class="carrito-btn">⬅ Seguir Agregando Pedido<span id="contadorCarrito" class="badge">0</span>
+</a>
+</header>
+
+<section class="carrito-wrapper">
+    <div id="mensajeVacio" class="mensaje-vacio"></div>
+    <div id="resumen" class="carrito-container"></div>
+
+    <div class="total-box" id="totalBox">
+        <h2 id="total"></h2>
+<section class="checkout" id="checkoutBox">
+
+    <h2>Datos del cliente</h2>
+
+<input type="text" id="nombreCliente" placeholder="Nombre completo" required>
+
+<input 
+    type="tel" 
+    id="telefonoCliente" 
+    placeholder="Teléfono"
+    inputmode="numeric"
+    pattern="[0-9]{9,}" 
+    required>
+
+<input type="email" id="correoCliente" placeholder="Correo electrónico" required>
+
+<input type="text" id="direccionCliente" placeholder="Dirección" required>
+
+</section>
+        
+        <button onclick="enviarWhatsApp()" class="pagar-btn" style="background:#25D366;">
+        📲 Enviar Pedidoor WhatsApp
+        </button>
+       
+        <button onclick="vaciarCarrito()" class="pagar-btn" style="background:red;">
+        🗑 Vaciar carrito
+        </button>
+
+    </div>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="carrito.js"></script>
+</body>
+</html>

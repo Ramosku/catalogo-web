@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Catalogo - Pedidos Online</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<div id="loader" style="text-align:center; padding:50px; font-size:20px;">
+    ⏳ Cargando productos...
+</div>
+<header class="navbar">
+    <h1>🛍️ Catalogo - Pedidos</h1>
+
+    <div class="nav-center">
+        <input type="text" id="buscador" placeholder="Buscar productos...">
+
+        <!-- 🔥 BOTÓN ACTUALIZADO -->
+        <a href="carrito.html" class="carrito-btn">
+        🛒 Pedido (<span id="contadorCarrito">0</span>)
+        </a>
+    </div>
+</header>
+
+<section class="hero">
+    <h2>🔥 Descubre los mejores productos 🔥</h2>
+</section>
+
+<section class="filtros">
+    <button onclick="filtrar('todos')">Todos</button>
+    <button onclick="filtrar('ropa')">Ropa</button>
+    <button onclick="filtrar('calzado')">Calzado</button>
+    <button onclick="filtrar('maquillaje')">Maquillaje</button>
+    <button onclick="filtrar('perfumes')">Perfumes</button>
+    <button onclick="filtrar('cremas')">Cremas</button>
+</section>
+
+<section id="productos" class="grid"></section>
+<script type="module" src="script.js"></script>
+
+
+</body>
+</html>

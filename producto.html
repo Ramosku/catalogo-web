@@ -1,0 +1,54 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Producto</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header class="navbar">
+    <h1>🛍️ Catalogo - Pedidos</h1>
+    <a href="index.html" class="carrito-btn">⬅ Volver</a>
+</header>
+
+<section class="detalle-wrapper">
+    <div class="detalle-container">
+
+        <div class="img-box">
+            <img id="imgProducto">
+        </div>
+
+        <div class="info">
+            <h2 id="nombre"></h2>
+            <p id="precio" class="precio"></p>
+
+            <p id="descripcion"></p>
+            <p id="marca"></p>
+            <p id="color"></p>
+            <p id="talla"></p>
+
+            <!-- CANTIDAD -->
+            <div class="cantidad-box">
+                <button onclick="cambiarCantidad(-1)">➖</button>
+                <span id="cantidad">1</span>
+                <button onclick="cambiarCantidad(1)">➕</button>
+            </div>
+
+            <button onclick="agregar(this)" class="agregar">
+                🛒 Agregar al carrito
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section class="relacionados">
+    <h2>Productos relacionados</h2>
+    <div id="relacionados" class="grid"></div>
+</section>
+
+<script src="producto.js"></script>
+</body>
+</html>
