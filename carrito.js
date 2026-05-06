@@ -79,7 +79,7 @@ function render() {
               <p class="detalle">
     💰 Precio: S/ ${p.precio} <br>
     🛒 Cantidad: ${p.cantidad} <br>
-    💵 Subtotal: <strong>S/ ${p.precio * p.cantidad}</strong>
+    💵 Subtotal: <strong>S/ ${(p.precio * p.cantidad).toFixed(2)}</strong>
 </p>
 
                 <div class="acciones">
@@ -92,7 +92,7 @@ function render() {
         </div>
         `;
 
-        total += p.precio * p.cantidad;
+        total += parseFloat((p.precio * p.cantidad).toFixed(2));
     });
 
    totalHTML.textContent = "Total: S/ " + total.toFixed(2);
